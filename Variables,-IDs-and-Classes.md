@@ -3,6 +3,6 @@ camelCase
 
 **CONST**
 
-CLASSES
+**CLASSES**
 
-IDS
+**IDS**

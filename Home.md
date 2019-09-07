@@ -3,14 +3,14 @@ Welcome to the Project1 wiki!
 # MAIN ROLES BY MEMBERS
 
 ## PROJECT MANAGER - Cecile
--pseudo coder
--resource provider
+* pseudo coder
+* resource provider
 
 ## LEAD DEVELOPER - Sean
--implementing apis
--overall functionality
+* implementing apis
+* overall functionality
 
 ## LEAD STYLE - Brittney
--Materialize 
--overall layout and feel
+* Materialize 
+* overall layout and feel
  

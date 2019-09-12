@@ -1,8 +1,8 @@
 Let's standardize!
 camelCase
 
-**CONST**
-
+**VARIABLES**
+citySearch : the string value collected from user input (ZIP code)
 
 **CLASSES** (mostly reserve the use of classes for css)
 
@@ -13,8 +13,3 @@ camelCase
 #city   <-- is the user input id
 
 #map  <-- is the map area(currently has a placeholder img
-
-#googleLatitude (if we choose to display their coordinates to the user)
-
-#googleLongitude (if we choose to display their coordinates to the user)
-

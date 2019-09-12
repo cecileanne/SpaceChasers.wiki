@@ -1,13 +1,17 @@
 Let's standardize!
+
 camelCase
 
 **VARIABLES**
 
 #citySearch : the string value collected from user input (ZIP code)
 
+
 **CLASSES** (mostly reserve the use of classes for css)
 
+
 **IDS**
+
 
 #cityForm <-- id for the whole form
 

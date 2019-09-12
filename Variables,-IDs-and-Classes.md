@@ -3,9 +3,11 @@ camelCase
 
 **CONST**
 
-**CLASSES**
+**CLASSES** (mostly reserve the use of classes for css)
 
 **IDS**
+
+#cityForm <-- id for the whole form
 
 #city   <-- is the user input id
 

@@ -1,6 +1,12 @@
 PROBLEM: we can ascertain probability of solar activity, and weather conditions after sunset for a given location (latitude and longitude). We have a start point for a location, but we do not have ending locations to recommend that will be dark enough (away from light pollution). We had originally planned on running a for loop of aurora.lives calls of latitude and longitude pairs north of the original location to look for activity and narrow it down, so in this scenario we're still running multiple calls but now instead of a range to search for ending locations, we can now use given locations to calculate distances (part of our MVP requirements that we hadn't solved yet)
 
-POSSIBLE SOLUTION: We use registered dark spaces as the potential ending locations for these trips we will send users on.
+POSSIBLE SOLUTION: We use registered dark spaces as the potential ending locations for these trips we will send users on.  
+
+WHY: 
+* It’s not redoing our work so much as giving us specific points to check against rather than searching a range of points. 
+* It uses the same APIs (AurorasLive and OpenWeather) with the addition of Leaflet as our mapping API (which has a reachability function which is nice so it takes some of the math out of our hands). 
+* It also doesn’t change our divs/design/results table at all
+* Luckily, it also doesn’t even really change our issues that much too eihter
 
 NEW LOGIC
 

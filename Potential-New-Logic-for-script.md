@@ -3,7 +3,8 @@ PROBLEM: we can ascertain probability of solar activity, and weather conditions 
 POSSIBLE SOLUTION: We use registered dark spaces as the potential ending locations for these trips we will send users on.
 
 NEW LOGIC
-`
+
+
 // // create an array of objects, where each object is a registered dark sky site 
 
 // const siteName {
@@ -13,6 +14,7 @@ NEW LOGIC
 //      longitude: -0.00000
 
 // }
+
 
 
 // // could possibly run this upon page load and then save to local storage to grab
@@ -41,6 +43,8 @@ NEW LOGIC
 
 
 
+
+
 // PART 2: THIS PART CAN BE SWAPPED WITH PART 3
 
 // For the objects that have probability of over 75%, for loop:
@@ -61,6 +65,8 @@ NEW LOGIC
 
 
 
+
+
 // PART 3: THIS PART CAN BE SWAPPED WITH PART 2 - whatever is more efficient
 
 // For locations that have 75% and higher probability of activity and clear weather 1 hour after sunset,
@@ -72,10 +78,11 @@ NEW LOGIC
 
 
 
+
 // when a user clicks on a table row, map updates and <div> with the instructions and inputs update to be driving directions.
 
 
-`
+
 
 NOTES:
 1. we would need to update our welcome message to include "In order to see the Northern Lights, you have to be far enough away from the man-made lights of a city, so we're showing you how to get to known locations that will be dark enough to view them"

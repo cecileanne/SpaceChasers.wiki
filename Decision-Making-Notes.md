@@ -15,3 +15,9 @@ Font Choices:
 Deciding how to choose recommended locations and how to incorporate into the script.
 The question since we didn't have an API, was do we manually create an array of objects with lat/long values. 
 More here: https://github.com/cecileanne/Project1/wiki/Potential-New-Logic-for-script
+List used for determining our end points - https://darksitefinder.com/dark-sites/list-of-dark-sites/
+Map of those end points - https://darksitefinder.com/maps/world.html#4/39.00/-98.00
+Official association site https://www.darksky.org/our-work/conservation/idsp/finder/
+https://www.darksky.org/our-work/conservation/idsp/parks/
+https://www.darksky.org/our-work/conservation/idsp/sanctuaries/
+

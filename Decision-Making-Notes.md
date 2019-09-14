@@ -21,3 +21,6 @@ The question since we didn't have an API, was do we manually create an array of 
 * https://www.darksky.org/our-work/conservation/idsp/parks/
 * https://www.darksky.org/our-work/conservation/idsp/sanctuaries/
 
+Decided not to calculate reachability because using: https://openrouteservice.org/dev/#/api-docs/v2/isochrones/{profile}/post becomes difficult because you have to decide if a user's starting point in in the polygon but that is tougher math than we can handle right now. Instead, we will let the user decide if they can make it or not from the list of places.
+
+
